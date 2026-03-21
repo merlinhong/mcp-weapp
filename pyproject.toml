@@ -36,8 +36,8 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/your-username/mcp-weapp"
-Issues = "https://github.com/your-username/mcp-weapp/issues"
+Homepage = "https://github.com/merlinhong/mcp-weapp"
+Issues = "https://github.com/merlinhong/mcp-weapp/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["mcp_weapp"]

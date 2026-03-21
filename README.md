@@ -13,7 +13,7 @@ MCP server for WeChat Mini Program DevTools automation on macOS.
 ## 安装
 
 ```bash
-git clone https://github.com/your-username/mcp-weapp.git
+git clone https://github.com/merlinhong/mcp-weapp.git
 cd mcp-weapp
 pip install -e .
 ```
@@ -106,4 +106,8 @@ pytest tests/
 
 ## License
 
-MIT
+MIT — 详见 [LICENSE](LICENSE) 文件。
+
+## Contributing
+
+欢迎提交 Issue 和 Pull Request，请先阅读 [CONTRIBUTING.md](CONTRIBUTING.md)。
